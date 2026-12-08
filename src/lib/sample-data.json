@@ -1,0 +1,706 @@
+{
+  "_note": "SAMPLE CONTENT ONLY. Names, prices, certifications and contact details are placeholders. Replace them in the admin dashboard (or here before seeding).",
+  "content": {
+    "settings": {
+      "studio_name": "Equilibra Pilates",
+      "tagline": "Pilates & Movement Studio",
+      "phone": "+00 000 000 0000",
+      "whatsapp": "000000000000",
+      "email": "hello@yourstudio.com",
+      "address": "Your street address, City, Country",
+      "map_query": "Pilates studio",
+      "hours": [
+        {
+          "days": "Monday – Friday",
+          "time": "06:30 – 21:00"
+        },
+        {
+          "days": "Saturday",
+          "time": "08:00 – 16:00"
+        },
+        {
+          "days": "Sunday",
+          "time": "09:00 – 13:00"
+        }
+      ],
+      "instagram": "https://instagram.com/",
+      "facebook": "https://facebook.com/",
+      "tiktok": "",
+      "instagram_handle": "@yourstudio",
+      "google_reviews_url": ""
+    },
+    "hero": {
+      "eyebrow": "Pilates & Movement Studio",
+      "headline": "Move Better. Feel Stronger. Live Balanced.",
+      "subheadline": "A calm, light-filled studio where expert instructors guide every movement — on the reformer, on the mat and one-to-one. Build deep strength, ease and posture that carries into everything you do.",
+      "image": "https://images.unsplash.com/photo-1747239202356-764770773c9a"
+    },
+    "promo": {
+      "enabled": true,
+      "title": "Your first session, on us",
+      "text": "New to the studio? Start with our introductory package and discover the method with a dedicated instructor.",
+      "cta": "Claim the intro offer",
+      "href": "/pricing#intro"
+    },
+    "about": {
+      "story": "We opened our doors with a simple belief: that thoughtful, precise movement can change how people feel in their bodies every single day. What began as a small room with two reformers has grown into a studio where clients of every age and ability train with intention.",
+      "philosophy": "We teach Pilates as it was meant to be — a system of controlled, mindful movement that connects breath, core and alignment. Every class is small enough that your instructor knows your name, your history and your goals.",
+      "mission": "To make expert-led Pilates welcoming and accessible, helping every client move with strength, freedom and confidence.",
+      "vision": "A community where people of every age see movement not as a chore but as a lifelong practice of care.",
+      "approach": [
+        {
+          "title": "Precision first",
+          "text": "Quality over quantity. We cue alignment carefully so every repetition counts."
+        },
+        {
+          "title": "Progressive programming",
+          "text": "Classes build week by week, so strength and control grow steadily and safely."
+        },
+        {
+          "title": "Breath & control",
+          "text": "Each movement is guided by the breath, creating focus and a deep mind-body connection."
+        },
+        {
+          "title": "Personal attention",
+          "text": "Small classes mean modifications and progressions tailored to your body."
+        }
+      ],
+      "facilities": [
+        "Fully equipped reformer studio",
+        "Cadillac, chair and barrel apparatus",
+        "Dedicated mat and mobility room",
+        "Private session suite",
+        "Changing rooms and showers",
+        "Filtered water and towels provided"
+      ]
+    },
+    "policies": {
+      "cancel_window_hours": 12,
+      "cancellation": "Cancel or reschedule free of charge up to 12 hours before class and your session is returned to your account. Later cancellations and no-shows use the session."
+    }
+  },
+  "instructors": [
+    {
+      "slug": "sofia-marin",
+      "name": "Sofia Marin",
+      "title": "Founder & Lead Instructor",
+      "bio": "Sofia discovered Pilates while recovering from a dance injury and has taught the method ever since. She leads our instructor training and loves helping clients find strength they didn't know they had.",
+      "photo_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
+      "certifications": [
+        "Comprehensive Pilates certification (Reformer, Mat, Cadillac, Chair)",
+        "Pre & postnatal Pilates training"
+      ],
+      "years_experience": 12,
+      "specializations": [
+        "Reformer",
+        "Rehabilitation",
+        "Pre & postnatal"
+      ],
+      "philosophy": "Every body is capable of beautiful movement. My job is to help you feel it."
+    },
+    {
+      "slug": "lena-hart",
+      "name": "Lena Hart",
+      "title": "Senior Reformer Instructor",
+      "bio": "Lena brings energy and precision to every class. With a background in athletics, she specialises in strength-focused reformer flows and advanced progressions.",
+      "photo_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80",
+      "certifications": [
+        "Comprehensive Reformer certification",
+        "Advanced Reformer repertoire"
+      ],
+      "years_experience": 8,
+      "specializations": [
+        "Advanced Reformer",
+        "Athletic conditioning",
+        "Core strength"
+      ],
+      "philosophy": "Challenge with control — strength is built where focus lives."
+    },
+    {
+      "slug": "daniel-reyes",
+      "name": "Daniel Reyes",
+      "title": "Mat & Mobility Instructor",
+      "bio": "Daniel's classes blend classical mat work with mobility training. He works closely with clients managing back pain and stiffness, guiding them towards easier, freer movement.",
+      "photo_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+      "certifications": [
+        "Mat Pilates certification",
+        "Mobility & flexibility coaching"
+      ],
+      "years_experience": 6,
+      "specializations": [
+        "Mat Pilates",
+        "Mobility",
+        "Back care"
+      ],
+      "philosophy": "Move a little every day, and move well."
+    },
+    {
+      "slug": "amara-cole",
+      "name": "Amara Cole",
+      "title": "Private & Beginner Specialist",
+      "bio": "Amara has a gift for making newcomers feel at home. She teaches our beginner foundations and private sessions, building confidence from the very first breath.",
+      "photo_url": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04",
+      "certifications": [
+        "Comprehensive Pilates certification",
+        "Movement for older adults"
+      ],
+      "years_experience": 9,
+      "specializations": [
+        "Beginners",
+        "Private sessions",
+        "Posture"
+      ],
+      "philosophy": "Foundations first — the basics, done well, are anything but basic."
+    }
+  ],
+  "classes": [
+    {
+      "slug": "reformer-pilates",
+      "name": "Reformer Pilates",
+      "category": "group",
+      "short_description": "Our signature class on the reformer — sculpting, strengthening and deeply energising.",
+      "description": "The reformer's springs and moving carriage add support and resistance, making every exercise both more accessible and more challenging. Expect a full-body flow that lengthens, tones and builds a strong, stable centre.",
+      "benefits": [
+        "Full-body strength and tone",
+        "Improved posture and alignment",
+        "Core stability",
+        "Low-impact on joints"
+      ],
+      "duration_min": 50,
+      "level": "All levels",
+      "max_participants": 8,
+      "image_url": "https://images.unsplash.com/photo-1747239685045-fcbcf98985db",
+      "instructor": "lena-hart"
+    },
+    {
+      "slug": "mat-pilates",
+      "name": "Mat Pilates",
+      "category": "group",
+      "short_description": "Classical mat work using your own body weight and small props.",
+      "description": "The foundation of the Pilates method. Using body weight, breath and small props such as rings and balls, mat classes build deep core strength, control and flexibility.",
+      "benefits": [
+        "Deep core strength",
+        "Body awareness",
+        "Flexibility",
+        "Practise anywhere"
+      ],
+      "duration_min": 45,
+      "level": "All levels",
+      "max_participants": 14,
+      "image_url": "https://images.unsplash.com/photo-1767611094402-2b28863b834f",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "slug": "private-sessions",
+      "name": "Private Pilates Sessions",
+      "category": "private",
+      "short_description": "One-to-one sessions designed entirely around your body and goals.",
+      "description": "Work individually with an instructor across the full range of apparatus. Ideal for beginners, injury recovery, specific goals or anyone who wants focused, personal attention.",
+      "benefits": [
+        "Fully personalised programme",
+        "Fastest progress",
+        "Ideal for injury recovery",
+        "Flexible scheduling"
+      ],
+      "duration_min": 55,
+      "level": "All levels",
+      "max_participants": 1,
+      "image_url": "https://images.unsplash.com/photo-1788463127084-9569ff96efbd",
+      "instructor": "amara-cole"
+    },
+    {
+      "slug": "semi-private-sessions",
+      "name": "Semi-Private Sessions",
+      "category": "private",
+      "short_description": "Train with a friend or partner and share the personal attention.",
+      "description": "Sessions for two or three people with similar goals. You get the individual focus of a private session with the motivation of training together.",
+      "benefits": [
+        "Personal attention",
+        "Train with a friend",
+        "Tailored progressions",
+        "Great value"
+      ],
+      "duration_min": 55,
+      "level": "All levels",
+      "max_participants": 3,
+      "image_url": "https://images.unsplash.com/photo-1788463127138-d17920230de9",
+      "instructor": "sofia-marin"
+    },
+    {
+      "slug": "group-classes",
+      "name": "Group Classes",
+      "category": "group",
+      "short_description": "Energising mixed-apparatus classes in a supportive small group.",
+      "description": "A dynamic class combining reformer, mat and small apparatus. Small groups keep the attention personal while the shared energy keeps you motivated.",
+      "benefits": [
+        "Varied, engaging workouts",
+        "Community and motivation",
+        "Strength and stamina",
+        "Expert cueing"
+      ],
+      "duration_min": 50,
+      "level": "Intermediate",
+      "max_participants": 10,
+      "image_url": "https://images.unsplash.com/photo-1763403921315-f2ef8697199f",
+      "instructor": "lena-hart"
+    },
+    {
+      "slug": "beginner-pilates",
+      "name": "Beginner Pilates",
+      "category": "group",
+      "short_description": "Learn the principles, breath and key movements in a relaxed, welcoming class.",
+      "description": "The perfect starting point. We slow things down to teach the fundamentals — breathing, core engagement and alignment — so you can move into any class with confidence.",
+      "benefits": [
+        "Learn correct technique",
+        "Build confidence",
+        "Gentle progression",
+        "No experience needed"
+      ],
+      "duration_min": 45,
+      "level": "Beginner",
+      "max_participants": 8,
+      "image_url": "https://images.unsplash.com/photo-1717500251741-cdbc93342d5a",
+      "instructor": "amara-cole"
+    },
+    {
+      "slug": "advanced-pilates",
+      "name": "Advanced Pilates",
+      "category": "group",
+      "short_description": "Challenging repertoire and flowing transitions for experienced clients.",
+      "description": "For clients with a solid foundation who want to be challenged. Expect advanced reformer repertoire, faster transitions and demanding strength and balance work.",
+      "benefits": [
+        "Advanced repertoire",
+        "Greater strength and control",
+        "Flow and endurance",
+        "Mastery of technique"
+      ],
+      "duration_min": 55,
+      "level": "Advanced",
+      "max_participants": 8,
+      "image_url": "https://images.unsplash.com/photo-1754257319787-4c19f30f2a16",
+      "instructor": "lena-hart"
+    },
+    {
+      "slug": "prenatal-pilates",
+      "name": "Prenatal Pilates",
+      "category": "specialty",
+      "short_description": "Safe, supportive movement adapted to each stage of pregnancy.",
+      "description": "Gentle, adapted Pilates to support your changing body, ease common discomforts and prepare for birth. Please obtain clearance from your healthcare provider before attending. (Remove this class in the admin dashboard if you don't offer it.)",
+      "benefits": [
+        "Pelvic floor awareness",
+        "Back and posture support",
+        "Breathing techniques",
+        "Gentle strength"
+      ],
+      "duration_min": 45,
+      "level": "All levels",
+      "max_participants": 6,
+      "image_url": "https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22",
+      "instructor": "sofia-marin"
+    },
+    {
+      "slug": "postnatal-pilates",
+      "name": "Postnatal Pilates",
+      "category": "specialty",
+      "short_description": "Rebuild core and pelvic floor strength gently after birth.",
+      "description": "A progressive programme to restore deep core function and pelvic floor strength after birth. Suitable from your healthcare provider's postnatal clearance. (Remove this class in the admin dashboard if you don't offer it.)",
+      "benefits": [
+        "Core and pelvic floor recovery",
+        "Posture for daily care",
+        "Gentle progression",
+        "Supportive community"
+      ],
+      "duration_min": 45,
+      "level": "Beginner",
+      "max_participants": 6,
+      "image_url": "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b",
+      "instructor": "sofia-marin"
+    },
+    {
+      "slug": "mobility-core",
+      "name": "Mobility, Flexibility & Core",
+      "category": "specialty",
+      "short_description": "Release tension, open the hips and spine and fire up the deep core.",
+      "description": "A restorative yet strengthening class that pairs mobility drills and stretching with targeted core work. A perfect complement to reformer training.",
+      "benefits": [
+        "Greater range of motion",
+        "Relief from stiffness",
+        "Deep core activation",
+        "Faster recovery"
+      ],
+      "duration_min": 45,
+      "level": "All levels",
+      "max_participants": 12,
+      "image_url": "https://images.unsplash.com/photo-1552196527-bffef41ef674",
+      "instructor": "daniel-reyes"
+    }
+  ],
+  "packages": [
+    {
+      "slug": "single",
+      "name": "Single Session",
+      "kind": "single",
+      "description": "Drop in to any group class.",
+      "price_cents": 3000,
+      "sessions": 1,
+      "validity_days": 30,
+      "benefits": [
+        "Any group class",
+        "Valid for 30 days"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "intro",
+      "name": "Introductory Package",
+      "kind": "intro",
+      "description": "For new clients — your first steps into Pilates.",
+      "price_cents": 6000,
+      "sessions": 3,
+      "validity_days": 21,
+      "benefits": [
+        "3 classes incl. a beginner session",
+        "Personal welcome & assessment",
+        "New clients only"
+      ],
+      "is_featured": true
+    },
+    {
+      "slug": "five-pack",
+      "name": "5 Sessions",
+      "kind": "pack",
+      "description": "Flexible credits for a regular practice.",
+      "price_cents": 13500,
+      "sessions": 5,
+      "validity_days": 60,
+      "benefits": [
+        "Any group class",
+        "Valid for 60 days",
+        "Free cancellation up to 12h"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "ten-pack",
+      "name": "10 Sessions",
+      "kind": "pack",
+      "description": "Our best value class pack.",
+      "price_cents": 25000,
+      "sessions": 10,
+      "validity_days": 90,
+      "benefits": [
+        "Any group class",
+        "Valid for 90 days",
+        "Priority waitlist"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "monthly",
+      "name": "Monthly Membership",
+      "kind": "monthly",
+      "description": "Eight classes every month for a steady routine.",
+      "price_cents": 18000,
+      "sessions": 8,
+      "validity_days": 30,
+      "benefits": [
+        "8 classes per month",
+        "Member events",
+        "10% off private sessions"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "unlimited",
+      "name": "Unlimited Membership",
+      "kind": "unlimited",
+      "description": "Train as often as you like.",
+      "price_cents": 26000,
+      "sessions": null,
+      "validity_days": 30,
+      "benefits": [
+        "Unlimited group classes",
+        "Priority booking",
+        "1 guest pass per month"
+      ],
+      "is_featured": false
+    },
+    {
+      "slug": "private-5",
+      "name": "Private Training — 5 Sessions",
+      "kind": "private",
+      "description": "One-to-one training tailored entirely to you.",
+      "price_cents": 42500,
+      "sessions": 5,
+      "validity_days": 90,
+      "benefits": [
+        "5 × 55-minute private sessions",
+        "Personal programme",
+        "Progress review"
+      ],
+      "is_featured": false
+    }
+  ],
+  "schedule_template": [
+    {
+      "day": 0,
+      "time": "07:00",
+      "class": "reformer-pilates",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 0,
+      "time": "09:30",
+      "class": "beginner-pilates",
+      "instructor": "amara-cole"
+    },
+    {
+      "day": 0,
+      "time": "12:15",
+      "class": "mat-pilates",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 0,
+      "time": "18:30",
+      "class": "group-classes",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 1,
+      "time": "07:00",
+      "class": "mat-pilates",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 1,
+      "time": "10:00",
+      "class": "prenatal-pilates",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 1,
+      "time": "17:30",
+      "class": "reformer-pilates",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 1,
+      "time": "19:00",
+      "class": "advanced-pilates",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 2,
+      "time": "07:00",
+      "class": "reformer-pilates",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 2,
+      "time": "09:30",
+      "class": "postnatal-pilates",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 2,
+      "time": "12:15",
+      "class": "mobility-core",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 2,
+      "time": "18:30",
+      "class": "beginner-pilates",
+      "instructor": "amara-cole"
+    },
+    {
+      "day": 3,
+      "time": "07:00",
+      "class": "group-classes",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 3,
+      "time": "11:00",
+      "class": "semi-private-sessions",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 3,
+      "time": "17:30",
+      "class": "mat-pilates",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 3,
+      "time": "19:00",
+      "class": "reformer-pilates",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 4,
+      "time": "07:00",
+      "class": "reformer-pilates",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 4,
+      "time": "12:15",
+      "class": "beginner-pilates",
+      "instructor": "amara-cole"
+    },
+    {
+      "day": 4,
+      "time": "17:30",
+      "class": "mobility-core",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 5,
+      "time": "08:30",
+      "class": "reformer-pilates",
+      "instructor": "sofia-marin"
+    },
+    {
+      "day": 5,
+      "time": "10:00",
+      "class": "advanced-pilates",
+      "instructor": "lena-hart"
+    },
+    {
+      "day": 5,
+      "time": "11:30",
+      "class": "mat-pilates",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 6,
+      "time": "09:30",
+      "class": "mobility-core",
+      "instructor": "daniel-reyes"
+    },
+    {
+      "day": 6,
+      "time": "11:00",
+      "class": "beginner-pilates",
+      "instructor": "amara-cole"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Client name",
+      "detail": "Member · sample review",
+      "quote": "The instructors notice every detail. After three months my back pain has eased and I stand taller than I have in years.",
+      "rating": 5
+    },
+    {
+      "name": "Client name",
+      "detail": "Member · sample review",
+      "quote": "I was nervous as a complete beginner, but the foundations class made me feel at home from the very first session.",
+      "rating": 5
+    },
+    {
+      "name": "Client name",
+      "detail": "Member · sample review",
+      "quote": "Beautiful studio, small classes and genuinely expert teaching. It has become the calmest part of my week.",
+      "rating": 5
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://images.unsplash.com/photo-1783841193384-4269c68aa050",
+      "alt": "Reformer studio with arched mirrors",
+      "category": "studio"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1788463127138-d17920230de9",
+      "alt": "Two clients training on reformers",
+      "category": "group"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1717500252709-05a73fc4f1da",
+      "alt": "Reformers and Cadillac apparatus",
+      "category": "equipment"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1788463127084-9569ff96efbd",
+      "alt": "Instructor guiding a private session",
+      "category": "private"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1761971975962-9cc397e2ba2a",
+      "alt": "Bright movement studio with large windows",
+      "category": "studio"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1763403921315-f2ef8697199f",
+      "alt": "Group mat class in bridge pose",
+      "category": "group"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
+      "alt": "Instructor portrait",
+      "category": "instructors"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1754257319723-6a775bedb0fc",
+      "alt": "Ball work in a one-to-one session",
+      "category": "private"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef",
+      "alt": "Towels and calm details in the changing area",
+      "category": "atmosphere"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1717500252297-b09508db7ceb",
+      "alt": "Studio equipment surrounded by plants",
+      "category": "equipment"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1747238415033-b74eec07eb59",
+      "alt": "Reformer flow in natural light",
+      "category": "group"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773",
+      "alt": "Mindful breathing",
+      "category": "atmosphere"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is Pilates?",
+      "answer": "Pilates is a low-impact system of exercise that builds core strength, flexibility, posture and body awareness through controlled, breath-led movement. It can be practised on a mat or on specialised equipment such as the reformer."
+    },
+    {
+      "question": "Is Pilates suitable for beginners?",
+      "answer": "Absolutely. Our Beginner Pilates class and Introductory Package are designed for people with no experience. Instructors offer modifications so every exercise suits your level."
+    },
+    {
+      "question": "Do I need previous experience?",
+      "answer": "No. Start with a beginner class or a private session and you'll learn the fundamentals safely before moving into other classes."
+    },
+    {
+      "question": "What should I wear?",
+      "answer": "Comfortable, fitted clothing that lets you move freely and lets your instructor see your alignment. Grip socks are required on the reformer and are available to buy at the studio."
+    },
+    {
+      "question": "How long is each session?",
+      "answer": "Most group classes run 45–50 minutes. Private and advanced sessions are 55 minutes. Each class page lists its exact duration."
+    },
+    {
+      "question": "How do I book a class?",
+      "answer": "Create an account, choose a package on the Pricing page, then pick your class, date, time and instructor on the Schedule page. You'll receive a confirmation immediately."
+    },
+    {
+      "question": "What is the cancellation policy?",
+      "answer": "You can cancel or reschedule free of charge up to 12 hours before class and the session is returned to your account. Later cancellations and no-shows use the session."
+    },
+    {
+      "question": "What is the difference between Mat and Reformer Pilates?",
+      "answer": "Mat Pilates uses your body weight and small props on the floor. Reformer Pilates uses a sliding carriage with adjustable springs for support and resistance, which allows a wider range of exercises and more variety in intensity."
+    }
+  ]
+}
